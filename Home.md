@@ -6,6 +6,7 @@ We encourage the organization of local SREs meetups in order to decentralize the
 ## Getting started
 
 ## First things to do
+* Before choosing the date, check if there's no other events at the same time (SRECon, DevOps Days, Meetups, etc) and it's not a [holiday in France](https://www.service-public.fr/particuliers/actualites/A15406).
 * Announce the event using our official Twitter and Telegram accounts via a pull request [here](https://github.com/sre-france/antenna/issues/new?assignees=&labels=content&template=new-content.md&title=Content%27s+title)
 * Define the format of the event, only talks, fireside chat, round table discussion or workshop
 
