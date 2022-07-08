@@ -13,6 +13,8 @@ We encourage the organization of local SREs meetups in order to decentralize the
 ## What to do one week before your event
 * Publish updates about the event, like the agenda, topics and speaker names
 * Send a message to every speaker to tell more about the hardware, network and software (Zoom, Google Meet, etc) required for the event and to ask if they have some special needs
+* Check recording, chat, share screen, microphone features
+* Link event accessibility supported browsers and authentification requirements
 
 ## What to do the day of your event
 
