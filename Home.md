@@ -22,6 +22,7 @@ We encourage the organization of local SREs meetups in order to decentralize the
 ## What to do the day after your event
 * Collect all the speaker's slides and put them under a new folder under [meetups/](https://github.com/sre-france/meetups/tree/main/meetups) using the format `YYYY-MM-DD`
 * Publish a summary of the event with all the links to slides and recordings on the official SRE France website via a pull request with content like [this](https://github.com/sre-france/website-src/commit/a61f515cbf6ddc2ada1e0965445e441e5f3a855c)
+* Share the summary/post with the sponsor and all the speakers
 
 ## Resources
 * Linux User Group HOWTO https://tldp.org/HOWTO/User-Group-HOWTO.html
